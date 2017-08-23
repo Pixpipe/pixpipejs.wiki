@@ -1,1 +1,1 @@
-Welcome to the pixpipejs wiki!
+## [Have an idea of feature?](Ideas of features)
