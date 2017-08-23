@@ -1,1 +1,5 @@
-[Have an idea of feature?](Ideas-of-features)
+## Don't want to make pull request but still have a great feature idea?
+In this collaborative section, you can list the features you would like to see in Pixpipejs. For each feature, please try to be as precise as possible and provide a use-case (you can also put a link to your email for further discussion)
+
+- Apply colormaps to Image2D to create fake colors from single channel 2D data.
+- [*(add another)*](https://github.com/Pixpipe/pixpipejs/wiki/Ideas-of-features/_edit)
