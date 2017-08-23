@@ -1,1 +1,1 @@
-## [Have an idea of feature?](Ideas of features)
+[Have an idea of feature?](Ideas-of-features)
